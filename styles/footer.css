@@ -1,0 +1,19 @@
+footer.footer {
+  padding: 44px 20px 50px 0;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+
+.footer * {
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 138%;
+}
+
+@media (max-width: 900px) {
+  footer.footer {
+    flex-direction: column;
+      padding: 22px 16px 31px 16px;
+  }
+}
